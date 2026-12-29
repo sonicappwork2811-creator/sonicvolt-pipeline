@@ -31,14 +31,17 @@ def run(cmd):
 
 def duration_of(path):
     """Clip length in seconds, with ffprobe or, when the runner lacks ffprobe, ffmpeg's banner."""
-    p = subprocess.run(
-        ["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", path],
-        capture_output=True, text=True)
-    if p.returncode == 0:
-        try:
-            return float(p.stdout.strip())
-        except ValueError:
-            pass
+    try:
+        p = subprocess.run(
+            ["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", path],
+            capture_output=True, text=True)
+        if p.returncode == 0:
+            try:
+                return float(p.stdout.strip())
+            except ValueError:
+                pass
+    except OSError:
+        pass  # ffprobe not installed on this machine
     q = subprocess.run(["ffmpeg", "-hide_banner", "-i", path], capture_output=True, text=True)
     m = re.search(r"Duration:\s*(\d+):(\d+):(\d+(?:\.\d+)?)", q.stderr or "")
     if m:
