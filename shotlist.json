@@ -1,0 +1,368 @@
+{
+  "episode": "SonicVolt - Episode 01 (سر الكهرباء)",
+  "fps": 24,
+  "width": 1280,
+  "height": 720,
+  "transition": {
+    "type": "fade",
+    "seconds": 0.12
+  },
+  "notes": "duration = length used from the generated clip in seconds. lines[].at = seconds from the start of this clip. Shot offsets are computed by summing durations, so you never edit absolute times.",
+  "shots": [
+    {
+      "id": 1,
+      "clip": "clips/clip01.mp4",
+      "still": "sonicvolt-lab-wide",
+      "action": "Soli leans forward and points at the bench; Maya follows his hand with her eyes.",
+      "duration": 5.0,
+      "lines": [
+        {
+          "file": "voice/l01.wav",
+          "at": 0.6,
+          "character": "Soli",
+          "text": "يا باشمهندس إسلام، هو احنا ليه بنحتاج الكهرباء في كل حاجة؟"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "clip": "clips/clip02.mp4",
+      "still": "sonicvolt-lab-wide",
+      "action": "Maya gestures toward the bench equipment while she talks; VoltBot's eyes blink once.",
+      "duration": 5.0,
+      "lines": [
+        {
+          "file": "voice/l02.wav",
+          "at": 0.5,
+          "character": "Maya",
+          "text": "أيوه، يعني الموبايل والتليفزيون والنور كلهم محتاجين كهرباء؟"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "clip": "clips/clip03.mp4",
+      "still": "sonicvolt-lab-wide",
+      "action": "Eng. Islam turns from the bench toward the kids and raises one hand to hold the thought.",
+      "duration": 5.0,
+      "lines": [
+        {
+          "file": "voice/l03.wav",
+          "at": 2.43,
+          "character": "Eng. Islam",
+          "text": "سؤال جميل جدا، بس قبل ما نعرف الكهرباء بتشغل إيه، لازم نعرف هي إيه أصلا."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "clip": "clips/clip04.mp4",
+      "still": "sonicvolt-lab-wide",
+      "action": "Eng. Islam keeps talking, small hand gesture; the kids stay still and listen.",
+      "duration": 3.6,
+      "lines": []
+    },
+    {
+      "id": 5,
+      "clip": "clips/clip05.mp4",
+      "still": "sonicvolt-shot-voltbot",
+      "action": "VoltBot rocks on the spot and its head-light pulses twice on the alert.",
+      "duration": 4.9,
+      "lines": [
+        {
+          "file": "voice/l04.wav",
+          "at": 0.75,
+          "character": "VoltBot",
+          "text": "تنبيه، تنبيه، عندنا سؤال علمي مهم."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "clip": "clips/clip06.mp4",
+      "still": "sonicvolt-shot-soli",
+      "action": "Soli turns toward VoltBot and asks his question, eyebrows up.",
+      "duration": 2.3,
+      "lines": [
+        {
+          "file": "voice/l05.wav",
+          "at": 0.48,
+          "character": "Soli",
+          "text": "طب قول لنا يا فولت بوت."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "clip": "clips/clip07.mp4",
+      "still": "sonicvolt-shot-voltbot",
+      "action": "VoltBot tilts its head to one side, then straightens, screen eyes bright.",
+      "duration": 5.0,
+      "lines": [
+        {
+          "file": "voice/l06.wav",
+          "at": 0.52,
+          "character": "VoltBot",
+          "text": "هل تعرفون أن الكهرباء مرتبطة بشحنات صغيرة جدا داخل المواد؟"
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "clip": "clips/clip08.mp4",
+      "still": "sonicvolt-shot-voltbot",
+      "action": "VoltBot's chest bolt flickers softly as it finishes the question; small servo shrug.",
+      "duration": 3.6,
+      "lines": []
+    },
+    {
+      "id": 9,
+      "clip": "clips/clip09.mp4",
+      "still": "sonicvolt-shot-islam",
+      "action": "Eng. Islam claps once, nods at VoltBot, then turns to the kids to explain.",
+      "duration": 4.0,
+      "lines": [
+        {
+          "file": "voice/l07.wav",
+          "at": 0.54,
+          "character": "Eng. Islam",
+          "text": "برافو يا فولت بوت، تعالى نشرح الموضوع ببساطة."
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "clip": "clips/clip10.mp4",
+      "still": "NEW STILL — atoms",
+      "action": "Glowing blue electrons drift left to right between the copper atoms, slow and steady.",
+      "duration": 5.0,
+      "lines": [
+        {
+          "file": "voice/l08.wav",
+          "at": 0.95,
+          "character": "Eng. Islam",
+          "text": "بصوا يا أبطال، كل المواد حوالينا بتتكون من ذرات، وجوه الذرات في إلكترونات ليها شحنة كهربائية."
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "clip": "clips/clip11.mp4",
+      "still": "NEW STILL — atoms",
+      "action": "The electron stream speeds up slightly; soft blue bloom breathes on the lattice.",
+      "duration": 5.0,
+      "lines": []
+    },
+    {
+      "id": 12,
+      "clip": "clips/clip12.mp4",
+      "still": "NEW STILL — atoms",
+      "action": "A last few electrons trail off to the right, glow settling.",
+      "duration": 1.0,
+      "lines": []
+    },
+    {
+      "id": 13,
+      "clip": "clips/clip13.mp4",
+      "still": "sonicvolt-shot-maya",
+      "action": "Maya looks up at Eng. Islam and asks her follow-up, hand half raised.",
+      "duration": 3.6,
+      "lines": [
+        {
+          "file": "voice/l09.wav",
+          "at": 0.53,
+          "character": "Maya",
+          "text": "يعني الإلكترونات دي ممكن تتحرك؟"
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "clip": "clips/clip14.mp4",
+      "still": "sonicvolt-shot-islam",
+      "action": "Eng. Islam answers with a short nod and draws a line in the air with one finger.",
+      "duration": 5.0,
+      "lines": [
+        {
+          "file": "voice/l10.wav",
+          "at": 0.56,
+          "character": "Eng. Islam",
+          "text": "بالضبط، ولما الشحنات الكهربائية تتحرك في مسار مناسب بيحصل تيار كهربائي."
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "clip": "clips/clip15.mp4",
+      "still": "sonicvolt-shot-islam",
+      "action": "He finishes the point and drops his hand, still looking at the kids.",
+      "duration": 2.1,
+      "lines": []
+    },
+    {
+      "id": 16,
+      "clip": "clips/clip16.mp4",
+      "still": "sonicvolt-shot-soli",
+      "action": "Soli rocks on his heels and asks his check question, head tilted.",
+      "duration": 5.0,
+      "lines": [
+        {
+          "file": "voice/l11.wav",
+          "at": 0.6,
+          "character": "Soli",
+          "text": "ها يعني كده الكهرباء بتساعد الأجهزة إنها تشتغل؟"
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "clip": "clips/clip17.mp4",
+      "still": "sonicvolt-shot-islam",
+      "action": "Eng. Islam gives a quick confirming nod and a small smile.",
+      "duration": 1.8,
+      "lines": [
+        {
+          "file": "voice/l12.wav",
+          "at": 1.03,
+          "character": "Eng. Islam",
+          "text": "بالضبط يا سولي."
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "clip": "clips/clip18.mp4",
+      "still": "NEW STILL — bench",
+      "action": "The LED bulb brightens, the fan blades turn, the phone's charging ring pulses.",
+      "duration": 5.0,
+      "lines": [
+        {
+          "file": "voice/l13.wav",
+          "at": 1.36,
+          "character": "VoltBot",
+          "text": "الكهرباء تساعدنا ننور البيوت ونشغل الأجهزة ونستخدم التكنولوجيا."
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "clip": "clips/clip19.mp4",
+      "still": "NEW STILL — bench",
+      "action": "Warm light swells across the bench, dust motes drift through it, fan keeps spinning.",
+      "duration": 4.6,
+      "lines": []
+    },
+    {
+      "id": 20,
+      "clip": "clips/clip20.mp4",
+      "still": "sonicvolt-shot-maya",
+      "action": "Maya turns to Eng. Islam and asks where electricity comes from.",
+      "duration": 3.9,
+      "lines": [
+        {
+          "file": "voice/l14.wav",
+          "at": 0.99,
+          "character": "Maya",
+          "text": "طيب يا باشمهندس، الكهرباء دي بنجيبها منين؟"
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "clip": "clips/clip21.mp4",
+      "still": "sonicvolt-shot-islam",
+      "action": "Eng. Islam answers, counting on his fingers, then opens his hand outward.",
+      "duration": 5.0,
+      "lines": [
+        {
+          "file": "voice/l15.wav",
+          "at": 0.97,
+          "character": "Eng. Islam",
+          "text": "سؤال ممتاز، ممكن ننتج الكهرباء من محطات مختلفة، ومنها الطاقة الشمسية وطاقة الرياح."
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "clip": "clips/clip22.mp4",
+      "still": "sonicvolt-shot-islam",
+      "action": "He finishes and looks back at the group, settling.",
+      "duration": 3.1,
+      "lines": []
+    },
+    {
+      "id": 23,
+      "clip": "clips/clip23.mp4",
+      "still": "sonicvolt-lab-wide",
+      "action": "Soli steps forward with his question; the others turn to look at him.",
+      "duration": 5.0,
+      "lines": [
+        {
+          "file": "voice/l16.wav",
+          "at": 1.39,
+          "character": "Soli",
+          "text": "أنا عايزة أعرف الكهرباء بتوصل لبيتنا ازاي؟"
+        },
+        {
+          "file": "voice/l17.wav",
+          "at": 4.82,
+          "character": "Maya",
+          "text": "وأنا كمان."
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "clip": "clips/clip24.mp4",
+      "still": "sonicvolt-lab-wide",
+      "action": "Maya nods quickly and answers; VoltBot's head-light blinks in agreement.",
+      "duration": 5.0,
+      "lines": [
+        {
+          "file": "voice/l18.wav",
+          "at": 1.69,
+          "character": "VoltBot",
+          "text": "تم تحديد موضوع الحلقة القادمة."
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "clip": "clips/clip25.mp4",
+      "still": "sonicvolt-lab-wide",
+      "action": "VoltBot announces the next episode, arms lifting slightly.",
+      "duration": 5.0,
+      "lines": [
+        {
+          "file": "voice/l19.wav",
+          "at": 0.68,
+          "character": "Eng. Islam",
+          "text": "استنونا في الحلقة الجاية وهنكتشف رحلة الكهرباء من محطة التوليد لحد بيتنا."
+        }
+      ]
+    },
+    {
+      "id": 26,
+      "clip": "clips/clip26.mp4",
+      "still": "sonicvolt-lab-wide",
+      "action": "Eng. Islam talks to camera, then gestures at the whole lab behind him.",
+      "duration": 5.0,
+      "lines": [
+        {
+          "file": "voice/l20.wav",
+          "at": 3.01,
+          "character": "Eng. Islam",
+          "text": "سونيك فولت، نتعلم ونكتشف ونبتكر."
+        }
+      ]
+    },
+    {
+      "id": 27,
+      "clip": "clips/clip27.mp4",
+      "still": "sonicvolt-lab-wide",
+      "action": "The four of them hold a smiling group beat, tiny idle motion only.",
+      "duration": 2.9,
+      "lines": []
+    }
+  ]
+}
