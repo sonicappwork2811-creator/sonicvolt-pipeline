@@ -14,6 +14,7 @@ Usage:
 import argparse
 import json
 import os
+import re
 import shutil
 import subprocess
 import sys
@@ -29,15 +30,20 @@ def run(cmd):
 
 
 def duration_of(path):
+    """Clip length in seconds, with ffprobe or, when the runner lacks ffprobe, ffmpeg's banner."""
     p = subprocess.run(
         ["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", path],
         capture_output=True, text=True)
-    if p.returncode != 0:
-        return None
-    try:
-        return float(p.stdout.strip())
-    except ValueError:
-        return None
+    if p.returncode == 0:
+        try:
+            return float(p.stdout.strip())
+        except ValueError:
+            pass
+    q = subprocess.run(["ffmpeg", "-hide_banner", "-i", path], capture_output=True, text=True)
+    m = re.search(r"Duration:\s*(\d+):(\d+):(\d+(?:\.\d+)?)", q.stderr or "")
+    if m:
+        return int(m.group(1)) * 3600 + int(m.group(2)) * 60 + float(m.group(3))
+    return None
 
 
 def main():
