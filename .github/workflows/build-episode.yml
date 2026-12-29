@@ -1,0 +1,46 @@
+name: Build episode
+
+on:
+  workflow_dispatch:
+    inputs:
+      strict:
+        description: "Fail the run if a clip listed in shotlist.json is missing"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Show ffmpeg version
+        run: ffmpeg -version | head -3
+
+      - name: Build episode
+        run: |
+          if [ "${{ inputs.strict }}" = "true" ]; then
+            python3 scripts/build_episode.py --shotlist shotlist.json --out episode.mp4 --strict
+          else
+            python3 scripts/build_episode.py --shotlist shotlist.json --out episode.mp4
+          fi
+
+      - name: Upload episode.mp4 artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: episode.mp4
+          path: episode.mp4
+          if-no-files-found: error
+
+      - name: Publish the cut as a release asset
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          tag="cut-${{ github.run_number }}"
+          gh release create "$tag" episode.mp4 \
+            --title "Episode cut ${{ github.run_number }}" \
+            --notes "Auto-built from commit ${{ github.sha }} on run ${{ github.run_id }}."
